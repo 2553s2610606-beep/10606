@@ -1,3 +1,3 @@
 import streamlit as st
-st.title('나는 짱이다' )
+st.title('주말' )
 st.write('바이브코딩이 재미있다!!')
